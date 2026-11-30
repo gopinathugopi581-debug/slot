@@ -81,7 +81,8 @@ Execute the program using runserver command.
         </tr>
     </table>
 </body>
-</html>'''
+</html>
+'''
 
 
 ## OUTPUT
